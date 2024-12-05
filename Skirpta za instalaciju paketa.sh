@@ -13,7 +13,7 @@ sudo dnf update -y
 # Instaliranje paketa
 for package in "${packages[@]}"; do
     echo "Instaliram $package..."
-    sudo dnf install -y $package
+    sudo dnf install $package
 done
 
 echo "Svi paketi su uspešno instalirani!"
