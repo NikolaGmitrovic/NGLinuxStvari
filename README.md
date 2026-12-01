@@ -10,4 +10,5 @@ Stvari i skripte za Linux instalacije
 ## Desktop okruzenja
   <ul>
     <li>GNOME</li>
+    <li>KDE</li>
   </ul>
